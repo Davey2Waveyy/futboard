@@ -1,0 +1,44 @@
+{
+  "ideaId": "example-realtime-sync",
+  "summary": "Realtime sync for the notes app — M/P1, 3 phases",
+  "phases": [
+    {
+      "name": "Setup",
+      "goal": "Stand up the sync skeleton",
+      "tasks": [
+        "Scaffold a sync service using TypeScript, Fastify, Vitest, npm",
+        "Wire CI, lint, and a smoke test"
+      ]
+    },
+    {
+      "name": "Core",
+      "goal": "Build realtime propagation",
+      "tasks": [
+        "Implement the websocket channel and conflict resolution",
+        "Cover the happy path and a reconnect case with tests"
+      ]
+    },
+    {
+      "name": "Ship",
+      "goal": "Release realtime sync",
+      "tasks": [
+        "Final QA across two devices",
+        "Ship and document the sync model"
+      ]
+    }
+  ],
+  "risks": [
+    "Conflict resolution is the hard part; budget time for offline edits"
+  ],
+  "firstCommit": "chore: scaffold realtime-sync service",
+  "stackUsed": [
+    "TypeScript",
+    "Fastify",
+    "React",
+    "Vitest",
+    "npm"
+  ],
+  "offStack": [],
+  "aiEnriched": true,
+  "generatedAt": "2026-05-24T21:35:18.486Z"
+}

@@ -1,0 +1,7 @@
+# local-first: your real captures stay on your machine, never in git
+/data/
+*.db
+.env
+.env.*
+node_modules/
+dist/
